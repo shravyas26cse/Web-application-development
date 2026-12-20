@@ -1,0 +1,10 @@
+[project]
+name = "mood-and-stress-journal"
+version = "1.0.0"
+description = "A calm, privacy-first web application for tracking daily moods, stress levels, triggers, coping strategies, and guided breathing."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+mood-journal = "server.app:main"

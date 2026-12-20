@@ -1,0 +1,2 @@
+# Stillness - Mood & Stress Journal uses only the Python standard library (Python 3.10+).
+# No third-party runtime packages are required to install or run the application.
